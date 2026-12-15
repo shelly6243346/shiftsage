@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="ShiftSage">
+  <rect width="40" height="40" rx="10" fill="#16382c"/>
+  <path d="M20 7c1.6 5.2 7.2 7.4 7.2 13.2A7.2 7.2 0 1 1 12.8 20.2C12.8 14.4 18.4 12.2 20 7z" fill="#f4efe4"/>
+  <path d="M20 16.5v8.2" stroke="#a33c1b" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="20" cy="26.6" r="1.7" fill="#a33c1b"/>
+</svg>

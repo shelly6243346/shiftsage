@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy — ShiftSage</title>
+  <meta name="description" content="Placeholder privacy note for the ShiftSage demo. Data stays in localStorage on your browser.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#16382c"/>
+          <path d="M20 7c1.6 5.2 7.2 7.4 7.2 13.2A7.2 7.2 0 1 1 12.8 20.2C12.8 14.4 18.4 12.2 20 7z" fill="#f4efe4"/>
+          <path d="M20 16.5v8.2" stroke="#e7b89a" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="20" cy="26.6" r="1.7" fill="#e7b89a"/>
+        </svg>
+        <span>ShiftSage</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a class="btn btn-primary" href="app.html">Open the app</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap legal">
+    <p class="kicker">Placeholder</p>
+    <h1>Privacy</h1>
+    <p class="lede">This is a placeholder privacy page for the ShiftSage demo. It is not a policy for a company, and it is not legal advice.</p>
+    <h2>What stays on this device</h2>
+    <p>The marketing page stores waitlist notes — name, email, restaurant name, and location count — in localStorage under the key <code>shiftsage.waitlist.v1</code>.</p>
+    <p>The app stores the workspace you edit — SOPs, the allergen matrix, crew, checklist marks, photo-proof file names, and questions — under <code>shiftsage.demo.v1</code>. Photo files themselves are not written into storage. A chosen image can be previewed for the session only.</p>
+    <h2>What this demo does not do</h2>
+    <p>There is no account, no server, and no analytics script. Fonts are files in this project, not a third-party font request. Questions are matched on your device against the SOP text in the library. Nothing in the chat is sent to WhatsApp, a phone carrier, Slack, or a model API.</p>
+    <h2>How to clear it</h2>
+    <p>Use <strong>Reset demo data</strong> in the app to restore the fictional Hearth &amp; Rye workspace. That does not remove waitlist notes. To remove everything this site stored, clear site data for this origin in your browser.</p>
+    <p><a href="index.html">Back to the site</a> · <a href="terms.html">Terms</a></p>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <strong>ShiftSage</strong>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="app.html">Open the app</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

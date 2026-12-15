@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShiftSage — SOP answers for restaurant crews, in the chat they already use</title>
+  <meta name="description" content="ShiftSage turns a cafe's recipes, allergen sheets, and checklists into cited chat answers, 60-second lessons, and shift lists for independent restaurants.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="ShiftSage home">
+        <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#16382c"/>
+          <path d="M20 7c1.6 5.2 7.2 7.4 7.2 13.2A7.2 7.2 0 1 1 12.8 20.2C12.8 14.4 18.4 12.2 20 7z" fill="#f4efe4"/>
+          <path d="M20 16.5v8.2" stroke="#e7b89a" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="20" cy="26.6" r="1.7" fill="#e7b89a"/>
+        </svg>
+        <span>ShiftSage</span>
+      </a>
+      <button class="btn btn-secondary menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="nav-links" aria-label="Primary">
+        <a href="#problem">The problem</a>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-primary" href="app.html">Open the app</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap hero">
+      <div>
+        <p class="kicker">For independent restaurants and small cafe groups</p>
+        <h1>SOP answers for the crew, in the chat they <em>already use</em>.</h1>
+        <p class="lede">Upload the recipes, allergen sheets, and opening lists you already wrote. Crew ask a question by text. ShiftSage answers from that binder, names the exact section, and shows you which SOP to write next.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="app.html">Open the app</a>
+          <a class="btn btn-secondary" href="#how">See how it works</a>
+        </div>
+        <p class="fine">The app opens a fictional two-cafe brand, Hearth &amp; Rye. No account. Nothing leaves this browser.</p>
+      </div>
+      <div class="phone" role="img" aria-label="Preview of a simulated crew chat. A barista asks how long to proof the brioche and whether the pesto has nuts. ShiftSage cites the SOP sections and escalates the allergen question to the shift manager.">
+        <div class="phone-screen">
+          <div class="phone-top" aria-hidden="true"><span>9:41</span><span>ShiftSage</span></div>
+          <div class="phone-channel">
+            <strong>River Market · crew</strong>
+            <span>WhatsApp · simulated</span>
+          </div>
+          <div class="bubbles">
+            <div class="bubble user"><span class="who">Jonah</span>How long do we proof the brioche?</div>
+            <div class="bubble bot">
+              <span class="who">ShiftSage</span>
+              Proof shaped brioche for 45–60 minutes at 75–78°F (24–26°C), until the dough has nearly doubled.
+              <span class="cite">Cited from Brioche dough → Proofing</span>
+            </div>
+            <div class="bubble user"><span class="who">Jonah</span>Does the pesto have nuts?</div>
+            <div class="bubble bot">
+              <span class="who">ShiftSage</span>
+              Yes. Basil pesto contains pine nuts, which are tree nuts, and Parmesan, which is milk.
+              <span class="cite">Cited from Basil pesto → Allergens</span>
+              <div class="escalate">Escalated to Priya Shah · River Market</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="problem">
+      <div class="wrap">
+        <p class="kicker">The Saturday problem</p>
+        <h2>The recipe is in a binder. The question is on the line.</h2>
+        <p class="section-intro">Independent cafes already have the answers. They are in a Google doc, a stained binder, or one manager's head. None of those are standing at the sandwich station at noon.</p>
+        <div class="grid-3" style="margin-top: 22px;">
+          <article class="card">
+            <p class="num">01</p>
+            <h3>The same question, every Saturday</h3>
+            <p>Proof times, soup holds, and dial-in recipes get asked again by whoever is new. The person who knows is on their day off, or on the patio with a guest.</p>
+          </article>
+          <article class="card">
+            <p class="num">02</p>
+            <h3>Allergen answers from memory</h3>
+            <p>Pesto, rye, tuna, oat milk. Guessing during a rush is how a nut allergy becomes an incident. The sheet exists. It is not in the crew's hand.</p>
+          </article>
+          <article class="card">
+            <p class="num">03</p>
+            <h3>The close list is in the office</h3>
+            <p>Opening, mid-shift, and closing checks get skipped when the clipboard stays on a desk. You hear about the warm walk-in at night, not at 7 a.m.</p>
+          </article>
+        </div>
+        <div class="scene" style="margin-top: 18px;">
+          <p>Noon. A new hire needs the brioche time, a guest is asking about pesto, and the only manager is seating the patio.</p>
+          <span>A familiar service. Not a quote from a customer, and not a statistic.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" style="padding-top: 0;">
+      <div class="wrap">
+        <p class="kicker">What the crew and the owner each get</p>
+        <h2>Four tools from the same binder.</h2>
+        <div class="grid-2" style="margin-top: 22px;">
+          <article class="card">
+            <p class="num">Chat</p>
+            <h3>Answers that cite the section</h3>
+            <p>Ask “how long do we proof the brioche?” and the reply quotes the proofing section. It does not invent a baking tip from the open internet. In this demo the chat is simulated for WhatsApp, SMS, and Slack.</p>
+          </article>
+          <article class="card">
+            <p class="num">Lessons</p>
+            <h3>60-second lessons and a quiz</h3>
+            <p>Each SOP becomes a short lesson and a quiz for new hires. Pass the handwashing, allergen, and cold-holding checks before anyone sells food alone. Progress sits on the team page.</p>
+          </article>
+          <article class="card">
+            <p class="num">Lists</p>
+            <h3>Opening, mid, and closing</h3>
+            <p>Daily lists per location, with photo-proof slots on the checks that matter: deck temperature, line temps, the soup label. This demo stores the file name, not the photo.</p>
+          </article>
+          <article class="card">
+            <p class="num">Gaps</p>
+            <h3>The questions you have not written down</h3>
+            <p>Wifi passwords, day-old bread discounts, Sunday catering. If it is not in an SOP, ShiftSage does not guess. The question lands on a Knowledge Gaps board so you know what to write next. Allergen and food-safety questions also go to the shift manager.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how" style="padding-top: 10px;">
+      <div class="wrap">
+        <p class="kicker">How it works</p>
+        <h2>From the binder to the group chat.</h2>
+        <div class="grid-4 steps" style="margin-top: 22px;">
+          <article class="card">
+            <p class="num">1</p>
+            <h3>Put the binder in</h3>
+            <p>Paste a recipe, an allergen sheet, or a procedure. The sample cafe already has fifteen, including pesto, brioche, and the line temps.</p>
+          </article>
+          <article class="card">
+            <p class="num">2</p>
+            <h3>Crew ask in chat</h3>
+            <p>They type the question the way they already text. The demo lets you switch a simulated WhatsApp, SMS, or Slack channel.</p>
+          </article>
+          <article class="card">
+            <p class="num">3</p>
+            <h3>The section comes back</h3>
+            <p>The answer names the document and the heading. Safety-critical questions are escalated to that location's shift manager even when an SOP exists.</p>
+          </article>
+          <article class="card">
+            <p class="num">4</p>
+            <h3>Gaps become the next SOP</h3>
+            <p>Unanswered questions stay on the dashboard. Turn one into a draft SOP, then ask it again. The loop is the product.</p>
+          </article>
+        </div>
+        <p style="margin-top: 18px;"><a class="btn btn-primary" href="app.html">Open the sample cafe</a></p>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="wrap">
+        <p class="kicker">Example pricing</p>
+        <h2>What a small group might pay.</h2>
+        <p class="section-intro">These prices are hypothetical examples for this demo. They are not a live offer. ShiftSage does not take payment, and nothing here is a contract.</p>
+        <div class="grid-3" style="margin-top: 22px;">
+          <article class="card">
+            <span class="example-tag">Example price</span>
+            <h3>Counter</h3>
+            <p class="price">$49 <small>/ month</small></p>
+            <p>Hypothetical example, not a live offer. One location.</p>
+            <ul>
+              <li>Crew chat with cited SOP answers</li>
+              <li>Recipe, procedure, and allergen library</li>
+              <li>Escalation to one shift manager</li>
+            </ul>
+          </article>
+          <article class="card featured">
+            <span class="example-tag">Example price</span>
+            <h3>Neighborhood</h3>
+            <p class="price">$129 <small>/ month</small></p>
+            <p>Hypothetical example, not a live offer. Up to four locations.</p>
+            <ul>
+              <li>Everything in Counter</li>
+              <li>60-second lessons, quizzes, onboarding progress</li>
+              <li>Opening, mid, and closing lists</li>
+            </ul>
+          </article>
+          <article class="card">
+            <span class="example-tag">Example price</span>
+            <h3>Small brand</h3>
+            <p class="price">$249 <small>/ month</small></p>
+            <p>Hypothetical example, not a live offer. Up to ten locations.</p>
+            <ul>
+              <li>Everything in Neighborhood</li>
+              <li>Knowledge Gaps across locations</li>
+              <li>Escalation routed by cafe</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" style="padding-top: 10px;">
+      <div class="wrap">
+        <p class="kicker">Questions owners actually ask</p>
+        <h2>FAQ</h2>
+        <div style="margin-top: 18px;">
+          <details class="faq">
+            <summary>Do crew members install another app?</summary>
+            <p>The product is meant to live in WhatsApp, SMS, or Slack. This demo simulates those chats in the browser so you can try the loop without connecting a phone number.</p>
+          </details>
+          <details class="faq">
+            <summary>Where do the answers come from?</summary>
+            <p>Only from the SOPs, recipes, and allergen sheets in the library. Every answer names the document and the section. Matching in this demo is deterministic and runs on your device. It is not a remote model.</p>
+          </details>
+          <details class="faq">
+            <summary>What if the SOP does not say?</summary>
+            <p>ShiftSage does not guess. The question is saved under Knowledge Gaps, escalated to the shift manager, and you can turn it into a draft SOP from the dashboard.</p>
+          </details>
+          <details class="faq">
+            <summary>What about allergens and food-safety temperatures?</summary>
+            <p>Those questions are escalated to the shift manager even when an SOP answer is found. In the sample cafe, Maple Street routes to Luis Ortega and River Market routes to Priya Shah. Both people are fictional.</p>
+          </details>
+          <details class="faq">
+            <summary>Is a real restaurant's data in the demo?</summary>
+            <p>No. Hearth &amp; Rye, its recipes, and its staff are fictional. You can edit them, paste your own text, and reset the demo. It stays in localStorage on this browser.</p>
+          </details>
+          <details class="faq">
+            <summary>Will the waitlist email me?</summary>
+            <p>No. The form stores what you type in localStorage so you can see a success state. Nothing is sent to a server. There is no mailing list behind this page.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band" id="waitlist">
+      <div class="wrap waitlist">
+        <div>
+          <p class="kicker" style="color: #f0c2a4;">Waitlist</p>
+          <h2>Leave a note for a real channel.</h2>
+          <p>WhatsApp, SMS, and Slack are simulated here. If you want a reminder of what this demo was when a live connection exists, save your details on this browser. We do not send them anywhere.</p>
+        </div>
+        <div class="card" id="waitlist-card">
+          <form id="waitlist-form" class="stack" novalidate>
+            <div>
+              <label for="wl-name">Your name</label>
+              <input id="wl-name" name="name" autocomplete="name" required>
+            </div>
+            <div>
+              <label for="wl-email">Email</label>
+              <input id="wl-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div>
+              <label for="wl-restaurant">Restaurant name</label>
+              <input id="wl-restaurant" name="restaurant" autocomplete="organization" required>
+            </div>
+            <div>
+              <label for="wl-locations">Number of locations</label>
+              <input id="wl-locations" name="locations" type="number" min="1" max="99" inputmode="numeric" required>
+            </div>
+            <p id="wl-error" class="form-error" hidden></p>
+            <button class="btn btn-clay" type="submit">Save my place on this browser</button>
+            <p class="fine">Stored locally as a demo. Not sent, not sold, not emailed.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div>
+        <strong>ShiftSage</strong>
+        <p class="fine" style="margin-top: 6px;">A shift coach for independent restaurants, cafes, and small multi-unit food brands. Demo project.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="app.html">Open the app</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+    <div class="wrap">
+      <p class="fine">© 2026 ShiftSage. Hearth &amp; Rye is a fictional cafe used as sample data.</p>
+    </div>
+  </footer>
+  <script src="js/landing.js"></script>
+</body>
+</html>

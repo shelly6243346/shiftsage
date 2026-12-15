@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShiftSage</title>
+  <meta name="description" content="ShiftSage demo workspace for the fictional Hearth &amp; Rye cafes: crew chat, SOP library, lessons, checklists, and knowledge gaps.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="app">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="demo-banner" role="note">Sample data — demo restaurant (fictional)</div>
+  <div class="shell" id="shell">
+    <button class="backdrop" type="button" data-action="close-menu" aria-label="Close menu"></button>
+    <aside class="sidebar" id="sidebar">
+      <a class="side-brand" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#f4efe4"/>
+          <path d="M20 7c1.6 5.2 7.2 7.4 7.2 13.2A7.2 7.2 0 1 1 12.8 20.2C12.8 14.4 18.4 12.2 20 7z" fill="#16382c"/>
+          <path d="M20 16.5v8.2" stroke="#9a3412" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="20" cy="26.6" r="1.7" fill="#9a3412"/>
+        </svg>
+        <span>
+          <strong>ShiftSage</strong>
+          <small id="side-brand-name">Hearth &amp; Rye</small>
+        </span>
+      </a>
+      <nav class="side-nav" aria-label="Workspace">
+        <a href="#chat" data-nav="chat">Crew Chat</a>
+        <a href="#library" data-nav="library">SOP Library</a>
+        <a href="#lessons" data-nav="lessons">Micro-lessons &amp; Quizzes</a>
+        <a href="#checklists" data-nav="checklists">Shift Checklists</a>
+        <a href="#team" data-nav="team">Team &amp; Onboarding</a>
+        <a href="#gaps" data-nav="gaps">Knowledge Gaps</a>
+        <a href="#settings" data-nav="settings">Settings</a>
+      </nav>
+      <div class="side-foot">
+        <a href="index.html">Back to site</a>
+        <button type="button" data-action="reset-demo">Reset demo data</button>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button class="menu-btn" type="button" data-action="menu" aria-expanded="false" aria-controls="sidebar">Menu</button>
+        <h1 class="view-title" id="view-title" tabindex="-1">Crew Chat</h1>
+        <label class="loc-label">Location
+          <select id="location-switch" aria-label="Location"></select>
+        </label>
+      </header>
+      <main class="canvas" id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <dialog id="dialog"></dialog>
+  <div id="live" class="sr-only" role="status" aria-live="polite"></div>
+  <div id="toast" role="status" hidden></div>
+  <noscript>
+    <p class="demo-banner">ShiftSage needs JavaScript for the demo workspace. The pages themselves are static files.</p>
+  </noscript>
+  <script src="js/engine.js"></script>
+  <script src="js/seed.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
