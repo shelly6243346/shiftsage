@@ -435,7 +435,7 @@
       '<div class="chat-layout"><div class="device"><div class="device-screen">' +
       '<div class="device-head"><strong>' + esc(place.name) + " · crew</strong><span>" + esc(channel ? channelName(channel) + " · simulated" : "No channel turned on") + "</span></div>" +
       '<div class="chat-log" id="chat-log" role="log" aria-label="Crew chat">' + state.thread.map(renderMsg).join("") + "</div>" +
-      '<form class="composer" id="chat-form"><input id="chat-input" name="q" maxlength="400" placeholder="Ask about a recipe, allergen, or checklist" aria-label="Question for the crew chat"' + disabled + ">" +
+      '<form class="composer" id="chat-form"><input id="chat-input" name="q" maxlength="400" placeholder="Ask from the SOPs" aria-label="Question for the crew chat"' + disabled + ">" +
       '<button class="btn btn-primary" type="submit"' + disabled + ">Send</button></form></div></div>" +
       '<div class="stack-gap"><section class="panel"><h2>Try a question</h2><div class="chips">' +
       chips.map(function (q) { return '<button type="button" class="chip" data-action="ask" data-question="' + esc(q) + '">' + esc(q) + "</button>"; }).join("") +
